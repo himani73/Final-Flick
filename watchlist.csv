@@ -1,0 +1,5 @@
+movie_name,Genres,Rating,Language,Duration,Descriptions,Emotions,Poster_URL,Trailer_URL
+La La Land,"Romance,Drama,Musical",8.0,English,128,Two artists fall in love while chasing their dreams in Los Angeles.,Dreamy,https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg,https://www.youtube.com/watch?v=0pdqf4P9MB8
+Zindagi Na Milegi Dobara,"Drama,Adventure,Comedy",8.2,Hindi,155,Three friends go on a road trip that transforms their lives forever.,Happy,https://image.tmdb.org/t/p/w500/3E0zCh8hVY9PvjI3sKQ3odxWkRX.jpg,https://www.youtube.com/watch?v=FJrpcDgC3zU
+Inside Out,"Animation,Comedy,Adventure",8.1,English,95,"Inside a girl’s mind, five emotions try to guide her through change.",Emotional,https://image.tmdb.org/t/p/w500/lRHE0vzf3oYJrhbsHXjIkF4Tl5A.jpg,https://www.youtube.com/watch?v=seMwpP0yeu4
+Avatar,"Sci-Fi,Adventure,Action",7.9,English,162,A paraplegic Marine is dispatched to the moon Pandora on a unique mission.,Awe,https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg,https://www.youtube.com/watch?v=5PSNL1qE6VY
